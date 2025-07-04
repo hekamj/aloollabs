@@ -132,6 +132,29 @@ app_license = "mit"
 # ---------------
 # Hook on document methods and events
 
+
+fixtures = [
+    "Custom Field",
+    
+    {
+        "dt": "Site Block",
+        "filters": []
+           
+    },
+  
+    {
+        "dt": "Site Page",
+        "filters": []
+           
+    },
+    {
+        "dt": "Sector",
+        "filters": []
+           
+    },
+  
+]
+
 # doc_events = {
 # 	"*": {
 # 		"on_update": "method",
@@ -237,3 +260,5 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+
+website_route_rules = [{'from_route': '/web/<path:app_path>', 'to_route': 'web'},]

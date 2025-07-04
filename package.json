@@ -1,0 +1,15 @@
+{
+  "name": "aloollabs",
+  "version": "1.0.0",
+  "description": "Web application by alool",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postinstall": "cd web && yarn install",
+    "dev": "cd web && yarn dev",
+    "build": "cd web && yarn build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

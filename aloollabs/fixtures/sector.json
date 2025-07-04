@@ -1,0 +1,96 @@
+[
+ {
+  "about": "<div class=\"ql-editor read-mode\"><h3>Overview</h3><p>AID recognizes that education and protection are foundational to sustainable development and human dignity. Our programs ensure access to quality education, protect vulnerable children and women from violence and exploitation, and promote inclusive, gender-sensitive learning environments.</p><h3>Key Interventions</h3><h4>Education</h4><ul><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Distribution of <strong>essential scholastic materials</strong> and <strong>dignity kits</strong> to underserved children and adolescent girls.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Support for school-aged children</strong> (21,500 enrolled or re-enrolled).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Capacity building for <strong>teachers and education officials</strong> (150 trained).</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Engagement in <strong>alternative education programming</strong> for out-of-school children.</li></ul><h4>Child Protection</h4><ul><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Provision of protective services to <strong>IDP children and caregivers</strong>, especially in conflict and drought-affected areas.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Psychosocial support and referrals for vulnerable children.</li></ul><h4>Gender-Based Protection</h4><ul><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Integration of <strong>child protection and gender equality</strong> measures into all education activities.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Promotion of <strong>girls’ education</strong> and leadership.</li></ul><h3>Impact</h3><ul><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Reached <strong>over 200,000 conflict and drought-affected individuals</strong> with protection services.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Enabled <strong>127,000 students</strong> to access textbooks and learning materials.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Advanced inclusive, equitable education and protection systems aligned with national priorities.</li></ul><p><br></p></div>",
+  "cover_image": "https://images.unsplash.com/photo-1637034132661-4f015591b84a?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA==",
+  "description": "AID recognizes that education and protection are foundational to sustainable development and human dignity.",
+  "docstatus": 0,
+  "doctype": "Sector",
+  "modified": "2025-07-03 08:46:30.683271",
+  "name": "education",
+  "published": 1,
+  "route": "education",
+  "stats": [
+   {
+    "color": "",
+    "description": "Active programs in this sector",
+    "icon": "BookOpen",
+    "label": "Programs",
+    "value": 78
+   },
+   {
+    "color": null,
+    "description": "Across all locations",
+    "icon": "Users",
+    "label": "People Reached",
+    "value": 120000
+   },
+   {
+    "color": null,
+    "description": "Regional coverage",
+    "icon": "Globe",
+    "label": "Locations",
+    "value": 25
+   },
+   {
+    "color": null,
+    "description": "Organizations collaborating",
+    "icon": "Handshake",
+    "label": "Partners",
+    "value": 78
+   }
+  ],
+  "title": "Education and Child Protection Sector"
+ },
+ {
+  "about": "<div class=\"ql-editor read-mode\"><h3>Overview</h3><p>The Food Security and Livelihoods (FSL) sector of AID addresses the urgent and long-term needs of agro-pastoral and pastoral communities through sustainable agricultural practices, emergency food aid, and livelihood diversification. Our interventions are designed to build resilience and reduce dependency by empowering households with the resources and knowledge needed for self-reliance.</p><h3>Key Interventions</h3><h4>Livestock Support</h4><ul><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Treatment of <strong>55,200 livestock</strong> benefiting <strong>13,800 households</strong>.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Vaccination of <strong>216,000 livestock</strong> benefiting <strong>18,000 households</strong>.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Provision of <strong>emergency livestock feed</strong> to <strong>12,000 households</strong>.</li></ul><h4>Agricultural Support</h4><ul><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Distribution of <strong>improved emergency crop seeds</strong>.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Establishment and support of <strong>10 crop farming cooperatives</strong>.</li></ul><h4>Livelihoods and Income Generation</h4><ul><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Promotion of <strong>Village Savings and Lending Associations (VSLAs)</strong> for financial inclusion.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Formation of <strong>22 income-generating groups</strong> and <strong>35 credit and saving cooperatives</strong>.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Training of <strong>120+ youth</strong> on life skills and employment-readiness.</li></ul><h4>Social Protection</h4><ul><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Support for orphans and highly vulnerable children.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Resilience-building initiatives tied to community-based disaster risk management.</li></ul><h3>Impact</h3><ul><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Benefited over <strong>752,400 pastoralist households</strong>.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Promoted sustainable livelihoods and reduced vulnerability through diversified income sources.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Strengthened local economies by enhancing access to financial tools and market-oriented production.</li></ul><p><br></p></div>",
+  "cover_image": null,
+  "description": "AID addresses the urgent and long-term needs of agro-pastoral and pastoral communities through sustainable agricultural practices, emergency food aid, and livelihood diversification.",
+  "docstatus": 0,
+  "doctype": "Sector",
+  "modified": "2025-07-03 08:46:54.759246",
+  "name": "livelihood",
+  "published": 1,
+  "route": "livelihood",
+  "stats": [],
+  "title": "Food Security and Livelihood Sector"
+ },
+ {
+  "about": "<div class=\"ql-editor read-mode\"><h3>Overview</h3><p>Aid for Integrated Development (AID) is committed to improving the health, dignity, and resilience of communities across Ethiopia by ensuring equitable access to safe water, appropriate sanitation, and hygiene services. In regions affected by drought, conflict, and displacement, our WASH and ESNFI interventions are lifesaving, community-centered, and designed for both immediate relief and long-term sustainability.</p><h3>Key Interventions</h3><ul><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Water Supply Systems</strong>:</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Construction and rehabilitation of <strong>boreholes</strong>, <strong>shallow wells</strong>, and <strong>river intakes</strong>.</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Installation of <strong>solar-powered water supply schemes</strong> (75 units completed).</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Construction of <strong>elevated concrete storage tanks</strong> and <strong>underground cemented cisterns (birkas)</strong>.</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Connection to <strong>public water points</strong> for household and institutional use.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Sanitation &amp; Hygiene</strong>:</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Development of <strong>emergency latrine blocks</strong> and <strong>institutional latrines</strong> (25 blocks constructed).</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Hygiene and sanitation promotion campaigns</strong> reaching nearly <strong>425,000 people</strong>.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Emergency Water Trucking</strong>:</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Trucked over <strong>500,000 m³ of water</strong>, serving approximately <strong>750,000 people</strong> in crisis-affected areas.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Non-Food Items (ESNFI)</strong>:</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Distribution of life-saving NFIs during emergencies, including shelter kits, water containers, and hygiene items.</li></ul><h3>Impact</h3><ul><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Ensured clean water access to vulnerable populations, including pastoral, agro-pastoral, and displaced communities.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Mitigated public health risks through the provision of safe sanitation and hygiene services.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Strengthened resilience by integrating renewable energy and sustainable infrastructure.</li></ul><p><br></p></div>",
+  "cover_image": "/files/kalafe.jpg",
+  "description": "our WASH and ESNFI interventions are lifesaving, community-centered, and designed for both immediate relief and long-term sustainability.\n",
+  "docstatus": 0,
+  "doctype": "Sector",
+  "modified": "2025-07-03 09:17:08.844358",
+  "name": "wash",
+  "published": 1,
+  "route": "wash",
+  "stats": [],
+  "title": "WASH & ESNFI Sector"
+ },
+ {
+  "about": "<div class=\"ql-editor read-mode\"><h3>Overview</h3><p>AID’s Health and Nutrition sector focuses on expanding access to essential healthcare services and addressing the root causes of malnutrition and disease, particularly in underserved and high-risk areas. Our integrated approach strengthens health systems, promotes disease prevention, and improves maternal and child health outcomes.</p><h3>Key Interventions</h3><ul><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Primary Healthcare Delivery</strong>:</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Establishment and expansion of <strong>health centers</strong> in remote communities.</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Deployment of <strong>Mobile Health and Nutrition Teams (MHNTs)</strong> to reach mobile and hard-to-access populations.</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Provision of <strong>emergency ambulance services</strong> for timely referrals.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Preventive and Reproductive Health</strong>:</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Promotion of <strong>sexual and reproductive health (SRH)</strong> awareness and services.</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Vaccination campaigns</strong> for children (2,100 vaccinated to date).</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Awareness campaigns targeting communicable diseases and hygiene practices.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Capacity Building</strong>:</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Training of 120 health professionals</strong> including midwives, nurses, and community health workers.</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Supply of <strong>essential medications</strong> and medical equipment.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span><strong>Nutrition Programs</strong>:</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Support for mothers and children through <strong>nutrition education and services</strong> (26,000 mothers supported).</li><li data-list=\"bullet\" class=\"ql-indent-1\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Screening and treatment of malnutrition cases in emergencies.</li></ul><h3>Impact</h3><ul><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Reached <strong>156,000 patients</strong> through direct health services.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Provided health education to over <strong>179,000 people</strong>, empowering communities to manage their health.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Reduced maternal and child mortality through targeted SRH and immunization initiatives.</li></ul><p><br></p></div>",
+  "cover_image": null,
+  "description": "We focus on expanding access to essential healthcare services and addressing the root causes of malnutrition and disease, particularly in underserved and high-risk areas.",
+  "docstatus": 0,
+  "doctype": "Sector",
+  "modified": "2025-07-03 08:48:46.015846",
+  "name": "health",
+  "published": 1,
+  "route": "health",
+  "stats": [],
+  "title": "Health & Nutrition Sector"
+ },
+ {
+  "about": "<div class=\"ql-editor read-mode\"><h3>Overview</h3><p>AID integrates Disaster Risk Reduction into all sectors to prepare vulnerable communities for climate-related shocks, conflicts, and other emergencies. By prioritizing local capacity and inclusive risk planning, we ensure that communities can anticipate, respond to, and recover from disasters.</p><h3>Key Interventions</h3><ul><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Establishment of <strong>community-based DRR committees</strong> in high-risk areas.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Development and dissemination of <strong>risk communication materials</strong> and early warning systems.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Integration of <strong>climate change adaptation</strong> practices into livelihood and WASH projects.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Engagement of local leaders and institutions in resilience planning.</li></ul><h3>Impact</h3><ul><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Reduced disaster vulnerability through localized preparedness strategies.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Fostered inclusive and resilient communities through capacity building.</li><li data-list=\"bullet\"><span class=\"ql-ui\" contenteditable=\"false\"></span>Contributed to national efforts on sustainable climate adaptation and community-based risk mitigation.</li></ul><p><br></p></div>",
+  "cover_image": null,
+  "description": "We Integrate DRR  into all sectors to prepare vulnerable communities for climate-related shocks, conflicts, and other emergencies.",
+  "docstatus": 0,
+  "doctype": "Sector",
+  "modified": "2025-07-03 08:51:37.536759",
+  "name": "drr",
+  "published": 0,
+  "route": "drr",
+  "stats": [],
+  "title": "Disaster Risk Reduction (DRR)"
+ }
+]
