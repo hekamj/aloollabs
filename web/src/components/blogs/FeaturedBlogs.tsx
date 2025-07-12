@@ -4,6 +4,7 @@ import { format } from "date-fns";
 import { Link } from "react-router-dom";
 import BlogGridSkeleton from "./BlogGridSkeleton"; // Assuming the component is in the same directory
 import { Separator } from "../ui/separator";
+import { Button } from "../ui/button";
 
 interface BlogPost {
   name: string;
@@ -117,6 +118,11 @@ const FeaturedBlogs: React.FC = () => {
           ))}
         </div>
       </div>
+      <div className="mt-2 flex justify-center sm:mt-8">
+          <Button variant="outline" className="w-full max-w-sm" asChild>
+            <Link to={`/web/blog`}> Browse All Articles</Link>
+          </Button>
+        </div>
     </div>
   );
 };

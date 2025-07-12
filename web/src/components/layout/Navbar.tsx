@@ -38,7 +38,7 @@ interface NavItem {
 const navigation: NavItem[] = [
   { name: "Home", href: "/home" },
   { name: "Who we are", href: "/about" },
-  { name: "Our Work", href: "/our-impact" },
+  
   {
     name: "What we do",
     items: [
@@ -61,7 +61,18 @@ const navigation: NavItem[] = [
 
     ],
   },
-  { name: "Publications", href: "/publications" },
+  {
+    name: "Resources",
+    items: [
+      { name: "Our Impact", href: "/our-impact" },
+      { name: "Blogs", href: "/blog" },
+      { name: "Publications", href: "/publications" },
+
+
+    ],
+  },
+  // { name: "Our Impact", href: "/our-impact" },
+  // { name: "Publications", href: "/publications" },
   { name: "Contact", href: "/contact" },
 ];
 
@@ -97,7 +108,7 @@ export default function Navbar() {
                             <React.Fragment key={subItem.name}>
                               {subItem.items ? (
                                 <DropdownMenuSub>
-                                  <DropdownMenuSubTrigger className="flex items-center justify-between">
+                                  <DropdownMenuSubTrigger className="flex items-center cursor-pointer justify-between">
                                     {subItem.name}
                                   </DropdownMenuSubTrigger>
                                   <DropdownMenuPortal>
@@ -117,7 +128,7 @@ export default function Navbar() {
                                 </DropdownMenuSub>
                               ) : (
                                 <DropdownMenuItem asChild>
-                                  <Link to={`/web${subItem.href!}`}>
+                                  <Link to={`/web${subItem.href!}`} className="cursor-pointer">
                                     {subItem.name}
                                   </Link>
                                 </DropdownMenuItem>
@@ -129,7 +140,7 @@ export default function Navbar() {
                     ) : (
                       <Link
                         to={`/web${item.href!}`}
-                        className="p-2 text-sm font-medium text-muted-foreground transition-colors hover:text-primary"
+                        className="p-2 text-lg font-medium text-foreground transition-colors cursor-pointer hover:text-primary"
                       >
                         {item.name}
                       </Link>

@@ -17,17 +17,17 @@ export default function Feature20() {
   };
 
   return (
-    <footer className="w-full bg-background text-foreground">
+    <footer className="w-full bg-black text-white/80">
       <div className="container mx-auto py-12">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
           {/* About Us Section */}
           <div className="space-y-4">
             <Link to="/web/home" className="flex items-center gap-2">
               {/* logo image */}
-              <img src="/aid-main.png" className="h-14 w-auto " />
+              <img src="/aid-white.png" className="h-22 w-auto " />
               
             </Link>
-            <p className="text-sm text-muted-foreground">
+            <p className="text-sm text-white/80">
             Building Resilience, Fostering Progress
             </p>
             <div className="flex gap-4">
@@ -76,8 +76,9 @@ export default function Feature20() {
 
           {/* Resources */}
           <div>
-            <h3 className="mb-4 text-lg font-semibold">Quick Links</h3>
-            <ul className="space-y-2">
+            <h3 className="mb-4 text-lg  font-semibold">Quick Links</h3>
+            
+            <ul className="space-y-2 ">
               <li>
                 <Link to="/web/home" className="text-sm hover:text-primary">
                   Home
@@ -131,7 +132,7 @@ export default function Feature20() {
           {/* Newsletter Section */}
           <div>
             <h3 className="mb-4 text-lg font-semibold">Stay Connected</h3>
-            <p className="mb-4 text-sm text-muted-foreground">
+            <p className="mb-4 text-sm text-white/80">
               Subscribe to our newsletter for updates and offers.
             </p>
             <form onSubmit={handleSubmit} className="space-y-2">
@@ -155,25 +156,25 @@ export default function Feature20() {
 
         {/* Bottom Section */}
         <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t pt-8 sm:flex-row">
-          <p className="text-sm text-muted-foreground">
+          <p className="text-sm text-white/80">
             © 2025 AID Integrated™. All rights reserved.
           </p>
           <nav className="flex gap-4">
             <Link
               to="/privacy"
-              className="text-sm text-muted-foreground hover:text-primary"
+              className="text-sm text-white/80 hover:text-primary"
             >
               Privacy Policy
             </Link>
             <Link
               to="/terms"
-              className="text-sm text-muted-foreground hover:text-primary"
+              className="text-sm text-white/80 hover:text-primary"
             >
               Terms of Service
             </Link>
             <Link
               to="/cookies"
-              className="text-sm text-muted-foreground hover:text-primary"
+              className="text-sm text-white/80 hover:text-primary"
             >
               Cookie Policy
             </Link>

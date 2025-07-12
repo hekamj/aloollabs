@@ -12,10 +12,10 @@
   "route",
   "published",
   "cover_image",
-  "section_break_kzck",
-  "stats",
   "about_section",
   "about",
+  "impact_section",
+  "stats",
   "connnections_tab"
  ],
  "fields": [
@@ -45,19 +45,14 @@
    "label": "Cover Image"
   },
   {
-   "collapsible": 1,
    "fieldname": "about_section",
    "fieldtype": "Section Break",
-   "label": "About"
+   "label": "More Info"
   },
   {
    "fieldname": "about",
    "fieldtype": "Text Editor",
    "label": "About"
-  },
-  {
-   "fieldname": "section_break_kzck",
-   "fieldtype": "Section Break"
   },
   {
    "fieldname": "stats",
@@ -81,6 +76,11 @@
    "fieldname": "published",
    "fieldtype": "Check",
    "label": "Published"
+  },
+  {
+   "fieldname": "impact_section",
+   "fieldtype": "Section Break",
+   "label": "Impact"
   }
  ],
  "grid_page_length": 50,
@@ -92,7 +92,7 @@
    "link_fieldname": "sector"
   }
  ],
- "modified": "2025-07-03 08:51:27.891159",
+ "modified": "2025-07-10 02:10:57.879486",
  "modified_by": "Administrator",
  "module": "Aloollabs",
  "name": "Sector",

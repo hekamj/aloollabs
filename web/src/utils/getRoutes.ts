@@ -3,6 +3,8 @@ import SingleBlog from '@/components/views/SingleBlog';
 import BlogsByCategory from "@/components/blogs/BlogsbyCategory";
 import SectorDetail from "@/components/views/SectorDetail";
 import ProgramDetail from "@/components/views/ProgramDetail";
+import PublicationDetail from "@/components/views/PublicationDetail";
+import BlogList from "@/components/blogs/BlogList";
 
 
 
@@ -31,6 +33,8 @@ export const getRoutes = (): RouteType[] => {
   routes.push({ path: '/web/blog/:categoryname', component: BlogsByCategory });
   routes.push({ path: '/web/sectors/:name', component: SectorDetail });
   routes.push({ path: '/web/programs/:name', component: ProgramDetail });
+  routes.push({ path: '/web/resources/:name', component: PublicationDetail });
+  routes.push({ path: '/web/blog', component: BlogList });
 
   // <Route path="/sectors/:name" element={<SectorDetailPage />} />
 

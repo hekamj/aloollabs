@@ -2929,5 +2929,25 @@
   "template": null,
   "title": "Hero with Right Image",
   "type": "Section"
+ },
+ {
+  "code": null,
+  "creation_type": "Direct",
+  "docstatus": 0,
+  "doctype": "Site Block",
+  "doctype_name": null,
+  "fields": [],
+  "folder_name": "sections",
+  "generate": "Folder Name",
+  "label": "Donation",
+  "modified": "2025-07-10 01:35:33.277995",
+  "module": null,
+  "name": "Donation",
+  "page": null,
+  "reference_name": null,
+  "standard": 0,
+  "template": null,
+  "title": "Donation",
+  "type": "Component"
  }
 ]

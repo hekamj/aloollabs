@@ -38,7 +38,7 @@ const BlogsByCategory: React.FC = () => {
     data: blogData,
     error,
     isLoading,
-  } = useFrappeGetDocList<BlogPost>("Article", {
+  } = useFrappeGetDocList<BlogPost>("Blog Post", {
     fields: [
       "name",
       "title",
@@ -65,7 +65,7 @@ const BlogsByCategory: React.FC = () => {
   });
 
   // Get total count of blogs for pagination
-  const { data: totalCount } = useFrappeGetDocList<BlogPost>("Article", {
+  const { data: totalCount } = useFrappeGetDocList<BlogPost>("Blog Post", {
     fields: ["name"],
     filters: [
       ["published", "=", 1],

@@ -25,12 +25,12 @@ const Contact2 = () => {
               <ul className="ml-4 list-disc">
                 <li>
                   <span className="font-bold">Phone: </span>
-                  (123) 34567890
+                  (+251)  252783968
                 </li>
                 <li>
                   <span className="font-bold">Email: </span>
                   <a href="" className="underline">
-                    your-email@example.com
+                    info@aiddev.net
                   </a>
                 </li>
               </ul>

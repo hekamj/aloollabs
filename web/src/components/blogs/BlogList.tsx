@@ -40,7 +40,7 @@ const BlogList: React.FC = () => {
     data: blogData,
     error,
     isLoading,
-  } = useFrappeGetDocList<BlogPost>("Article", {
+  } = useFrappeGetDocList<BlogPost>("Blog Post", {
     fields: [
       "name",
       "title",
@@ -84,18 +84,18 @@ const BlogList: React.FC = () => {
     <div className="container mx-auto py-28">
       {/* All Blog Posts Section */}
       <section>
-        <h2 className="text-3xl font-bold mb-2">All blog posts</h2>
+        <h2 className="text-3xl font-bold mb-2">Recent Stories</h2>
         <Separator className=" mb-8" />
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 p-4 mb-12">
           {paginatedBlogs.map((blog, index) => (
-            <Link key={blog.name} to={`/${blog.route}`} className="group block">
+            <Link key={blog.name} to={`/web/${blog.route}`} className="group block">
               <div className="relative">
                 <img
                   src={blog.meta_image}
                   alt={blog.title}
                   className="w-full h-50 object-cover"
                 />
-                <div className="p-6">
+                <div className="p-1">
                   <div className="flex items-center space-x-2 text-sm">
                     <span>{blog.blogger}</span>
                     <span>•</span>
@@ -109,10 +109,10 @@ const BlogList: React.FC = () => {
                       {blog.blog_category}
                     </Badge>
                   </div>
-                  <h3 className="text-lg font-bold mt-2 hover:text-primary">
+                  <h3 className="text-lg font-bold mt-2 line-clamp-3 hover:text-primary">
                     {blog.title}
                   </h3>
-                  <p className="text-sm text-gray-500 mt-1">
+                  <p className="text-sm text-gray-500 mt-1 line-clamp-2">
                     {blog.blog_intro}
                   </p>
                   {/* <Button
