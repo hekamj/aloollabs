@@ -1,186 +1,177 @@
-"use client";
+import { Link } from "react-router-dom";
+import { useFrappeGetDoc } from "frappe-react-sdk";
+import { Facebook, Twitter, Instagram, Linkedin, Github } from "lucide-react";
 
-import { useState } from "react";
-import {Link} from "react-router-dom";
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Facebook, Github, Instagram, Linkedin, Twitter } from "lucide-react";
+interface FooterItem {
+  label: string;
+  url: string;
+  parent_label?: string;
+}
 
-export default function Feature20() {
-  const [email, setEmail] = useState("");
+interface GroupedFooterItems {
+  [key: string]: {
+    label: string;
+    children: FooterItem[];
+  };
+}
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    // Handle newsletter subscription logic here
-    console.log("Subscribed:", email);
-    setEmail("");
+interface SocialLink {
+  icon: React.ReactNode;
+  href: string;
+  label: string;
+}
+
+const socialLinks: SocialLink[] = [
+  {
+    icon: <Facebook className="h-5 w-5" />,
+    href: "https://www.facebook.com/aloolcreative",
+    label: "Facebook"
+  },
+  {
+    icon: <Twitter className="h-5 w-5" />,
+    href: "#",
+    label: "Twitter"
+  },
+  {
+    icon: <Instagram className="h-5 w-5" />,
+    href: "#",
+    label: "Instagram"
+  },
+  {
+    icon: <Linkedin className="h-5 w-5" />,
+    href: "#",
+    label: "LinkedIn"
+  },
+  {
+    icon: <Github className="h-5 w-5" />,
+    href: "#",
+    label: "GitHub"
+  }
+];
+
+export function Footer() {
+  const { data, error } = useFrappeGetDoc("Site Settings", "Site Settings");
+
+  // Group footer items
+  const groupFooterItems = (items: FooterItem[] = []): { standalone: FooterItem[], grouped: GroupedFooterItems } => {
+    const result: { standalone: FooterItem[], grouped: GroupedFooterItems } = {
+      standalone: [],
+      grouped: {}
+    };
+
+    items.forEach(item => {
+      if (!item.parent_label) {
+        // Standalone footer item
+        if (item.label && item.url) {
+          result.standalone.push(item);
+        }
+      } else {
+        // Grouped item under a section
+        if (!result.grouped[item.parent_label]) {
+          result.grouped[item.parent_label] = {
+            label: item.parent_label,
+            children: []
+          };
+        }
+        result.grouped[item.parent_label].children.push(item);
+      }
+    });
+
+    return result;
   };
 
+  const { standalone, grouped } = groupFooterItems(data?.footer_items || []);
+
   return (
-    <footer className="w-full bg-black text-white/80">
-      <div className="container mx-auto py-12">
-        <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-4">
-          {/* About Us Section */}
-          <div className="space-y-4">
-            <Link to="/web/home" className="flex items-center gap-2">
-              {/* logo image */}
-              <img src="/aid-white.png" className="h-22 w-auto " />
-              
-            </Link>
-            <p className="text-sm text-white/80">
-            Building Resilience, Fostering Progress
-            </p>
-            <div className="flex gap-4">
-              <Button
-                variant="ghost"
-                size="icon"
-                className="hover:text-primary"
-              >
-                <Facebook className="size-4" />
-                <span className="sr-only">Facebook</span>
-              </Button>
-              <Button
-                variant="ghost"
-                size="icon"
-                className="hover:text-primary"
-              >
-                <Twitter className="size-4" />
-                <span className="sr-only">Twitter</span>
-              </Button>
-              <Button
-                variant="ghost"
-                size="icon"
-                className="hover:text-primary"
-              >
-                <Instagram className="size-4" />
-                <span className="sr-only">Instagram</span>
-              </Button>
-              <Button
-                variant="ghost"
-                size="icon"
-                className="hover:text-primary"
-              >
-                <Github className="size-4" />
-                <span className="sr-only">GitHub</span>
-              </Button>
-              <Button
-                variant="ghost"
-                size="icon"
-                className="hover:text-primary"
-              >
-                <Linkedin className="size-4" />
-                <span className="sr-only">LinkedIn</span>
-              </Button>
+    <footer className="bg-black">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="py-16">
+          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+            {/* Company Info Section */}
+            <div className="space-y-8">
+              <div className="flex items-center">
+                {data?.footer_logo && (
+                  <img src={data.footer_logo} alt={data.app_name || ""} className="h-auto max-h-[110px] w-auto brightness-0 invert" />
+                )}
+               
+              </div>
+              {data?.footer_description && (
+                <p className="text-sm text-gray-400 leading-relaxed">
+                  {data.footer_description}
+                </p>
+              )}
             </div>
-          </div>
 
-          {/* Resources */}
-          <div>
-            <h3 className="mb-4 text-lg  font-semibold">Quick Links</h3>
-            
-            <ul className="space-y-2 ">
-              <li>
-                <Link to="/web/home" className="text-sm hover:text-primary">
-                  Home
-                </Link>
-              </li>
-              <li>
-                <Link to="/web/about" className="text-sm hover:text-primary">
-                About Us
-                </Link>
-              </li>
-              <li>
-                <Link to="/web/what-we-do" className="text-sm hover:text-primary">
-                What we do
-                </Link>
-              </li>
-              <li>
-                <Link to="/web/contact" className="text-sm hover:text-primary">
-                  Contact
-                </Link>
-              </li>
-            </ul>
-          </div>
+            {/* Grouped Sections */}
+            {Object.entries(grouped).map(([sectionLabel, section]) => (
+              <div key={sectionLabel}>
+                <h3 className="text-sm font-semibold text-white uppercase tracking-wider mb-4">
+                  {sectionLabel}
+                </h3>
+                <ul className="mt-3 space-y-3">
+                  {section.children.map((item) => (
+                    <li key={item.label}>
+                      <Link
+                        to={item.url}
+                        className="text-sm text-gray-400 hover:text-primary transition-colors duration-200"
+                      >
+                        {item.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
 
-          {/* Company */}
-          <div>
-            <h3 className="mb-4 text-lg font-semibold">Programs</h3>
-            <ul className="space-y-2">
-              <li>
-                <Link to="/web/sectors/education" className="text-sm hover:text-primary">
-                Education & Protection
-                </Link>
-              </li>
-              <li>
-                <Link to="/web/sectors/livelihood" className="text-sm hover:text-primary">
-                Food Security
-                </Link>
-              </li>
-              <li>
-                <Link to="/web/sectors/wash" className="text-sm hover:text-primary">
-                WASH & ESNFI
-                </Link>
-              </li>
-              <li>
-                <Link to="/web/sectors//health" className="text-sm hover:text-primary">
-                Health & Nutrition
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          {/* Newsletter Section */}
-          <div>
-            <h3 className="mb-4 text-lg font-semibold">Stay Connected</h3>
-            <p className="mb-4 text-sm text-white/80">
-              Subscribe to our newsletter for updates and offers.
-            </p>
-            <form onSubmit={handleSubmit} className="space-y-2">
-              <Input
-                type="email"
-                placeholder="Enter your email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                className="w-full"
-                required
-              />
-              <Button
-                type="submit"
-                className="w-full bg-primary text-primary-foreground hover:bg-primary/90"
-              >
-                Subscribe
-              </Button>
-            </form>
+            {/* Standalone Links Section (if any) */}
+            {standalone.length > 0 && (
+              <div>
+                <h3 className="text-sm font-semibold text-white uppercase tracking-wider mb-4">
+                  Quick Links
+                </h3>
+                <ul className="mt-3 space-y-3">
+                  {standalone.map((item) => (
+                    <li key={item.label}>
+                      <Link
+                        to={item.url}
+                        className="text-sm text-gray-400 hover:text-white transition-colors duration-200"
+                      >
+                        {item.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </div>
         </div>
 
-        {/* Bottom Section */}
-        <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t pt-8 sm:flex-row">
-          <p className="text-sm text-white/80">
-            © 2025 AID Integrated™. All rights reserved.
-          </p>
-          <nav className="flex gap-4">
-            <Link
-              to="/privacy"
-              className="text-sm text-white/80 hover:text-primary"
-            >
-              Privacy Policy
-            </Link>
-            <Link
-              to="/terms"
-              className="text-sm text-white/80 hover:text-primary"
-            >
-              Terms of Service
-            </Link>
-            <Link
-              to="/cookies"
-              className="text-sm text-white/80 hover:text-primary"
-            >
-              Cookie Policy
-            </Link>
-          </nav>
+        {/* Bottom Section with Social Icons */}
+        <div className="border-t border-white/10 py-8">
+          <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
+            <p className="text-sm text-gray-400">
+             © {new Date().getFullYear()} {data?.app_name || ""}. All rights reserved.
+            </p>
+            
+            <div className="flex space-x-6">
+              {socialLinks.map((social) => (
+                <a
+                  key={social.label}
+                  href={social.href}
+                  className="text-gray-400 hover:text-white transition-colors duration-200"
+                  aria-label={social.label}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  {social.icon}
+                </a>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </footer>
   );
 }
+
+export default Footer;
