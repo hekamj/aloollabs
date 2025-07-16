@@ -134,28 +134,19 @@ app_logo_url = "/assets/aloollabs/web/favicon.svg"
 # Hook on document methods and events
 
 
-# fixtures = [
-#     "Custom Field",
+fixtures = [
+    "Custom Field",
     
-#     {
-#         "dt": "Site Block",
-#         "filters": []
+    {
+        "dt": "Site Block",
+        "filters": []
            
-#     },
+    },
   
-#     {
-#         "dt": "Site Page",
-#         "filters": []
-           
-#     },
-#     {
-#         "dt": "Sector",
-#         "filters": []
-           
-#     },
+  
 
   
-# ]
+]
 
 # doc_events = {
 # 	"*": {
