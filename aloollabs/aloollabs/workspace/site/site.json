@@ -1,0 +1,167 @@
+{
+ "app": "aloollabs",
+ "charts": [],
+ "content": "[{\"id\":\"FD8B6Wdbp8\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Site</span>\",\"col\":12}},{\"id\":\"qp_AJT1H9y\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Site Page\",\"col\":3}},{\"id\":\"XOtw7uhK3O\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Site Block\",\"col\":3}},{\"id\":\"nvhDd731hm\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"CkrklnuD8Y\",\"type\":\"card\",\"data\":{\"card_name\":\"Masters\",\"col\":4}},{\"id\":\"qmQw2rfUTU\",\"type\":\"card\",\"data\":{\"card_name\":\"Blogs\",\"col\":4}},{\"id\":\"n2qyIOFfMv\",\"type\":\"card\",\"data\":{\"card_name\":\"Other Docs\",\"col\":4}}]",
+ "creation": "2025-07-16 19:51:05.101378",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "web",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Site",
+ "link_type": "DocType",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Masters",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Site Page",
+   "link_count": 0,
+   "link_to": "Site Page",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Site Block",
+   "link_count": 0,
+   "link_to": "Site Block",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Site Settings",
+   "link_count": 0,
+   "link_to": "Site Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Blogs",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Blog Post",
+   "link_count": 0,
+   "link_to": "Blog Post",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Blog Category",
+   "link_count": 0,
+   "link_to": "Blog Category",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Blogger",
+   "link_count": 0,
+   "link_to": "Blogger",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Other Docs",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sector",
+   "link_count": 0,
+   "link_to": "Sector",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Program",
+   "link_count": 0,
+   "link_to": "Program",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Partner",
+   "link_count": 0,
+   "link_to": "Partner",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2025-07-16 19:53:44.603195",
+ "modified_by": "Administrator",
+ "module": "Aloollabs",
+ "name": "Site",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 23.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Site Page",
+   "link_to": "Site Page",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Site Block",
+   "link_to": "Site Block",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Site",
+ "type": "Workspace"
+}

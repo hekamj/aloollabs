@@ -22,7 +22,7 @@ export default function ListGrid() {
 
   return (
     <div className="max-w-7xl mx-auto px-4 py-10">
-      <h2 className="text-2xl font-bold mb-6 text-center">Explore Our Sectors</h2>
+      <h2 className="text-2xl font-bold mb-6 text-center">Thematic Areas</h2>
 
       {isLoading ? (
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">

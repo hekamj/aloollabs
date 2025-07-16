@@ -29,18 +29,18 @@ export default function SectorDetail() {
   return (
     <div className="mx-auto">
       {/* Cover Image */}
-      <div className="relative h-64 w-full overflow-hidden  bg-gray-100">
+  
+      <div className="relative h-84 w-full overflow-hidden rounded-b-xl bg-gray-100">
         <img
           src={sector.cover_image || "/placeholder.jpg"}
           alt={sector.title}
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent">
-          <div className="absolute bottom-4 left-0 p-6 w-full">
-            <h1 className="text-xl sm:text-3xl lg:text-4xl font-extrabold text-white leading-tight tracking-tight drop-shadow-md">
-              {sector.title}
-            </h1>
-          </div>
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent" />
+        <div className="absolute bottom-4 left-0 p-6 w-full">
+          <h1 className="text-3xl sm:text-4xl font-bold text-white drop-shadow-md">
+            {sector.title}
+          </h1>
         </div>
       </div>
       <div className="mb-3">

@@ -8,18 +8,22 @@
  "engine": "InnoDB",
  "field_order": [
   "title",
-  "route",
+  "partner_name",
   "column_break_naqj",
   "published",
   "logo",
+  "cover_image",
+  "route",
   "about_section",
+  "description",
   "about"
  ],
  "fields": [
   {
+   "description": "Abbreviated name",
    "fieldname": "title",
    "fieldtype": "Data",
-   "label": "Partner Name",
+   "label": "Title",
    "reqd": 1
   },
   {
@@ -46,7 +50,6 @@
    "label": "Logo"
   },
   {
-   "collapsible": 1,
    "fieldname": "about_section",
    "fieldtype": "Section Break",
    "label": "About"
@@ -55,6 +58,23 @@
    "fieldname": "about",
    "fieldtype": "Text Editor",
    "label": "About"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Small Text",
+   "label": "Description"
+  },
+  {
+   "fieldname": "cover_image",
+   "fieldtype": "Attach Image",
+   "label": "Cover Image"
+  },
+  {
+   "description": "Full Name of the Partner",
+   "fieldname": "partner_name",
+   "fieldtype": "Data",
+   "label": "Partner Name",
+   "reqd": 1
   }
  ],
  "grid_page_length": 50,
@@ -62,7 +82,7 @@
  "index_web_pages_for_search": 1,
  "links": [],
  "make_attachments_public": 1,
- "modified": "2025-07-03 00:24:15.514295",
+ "modified": "2025-07-16 21:00:56.362538",
  "modified_by": "Administrator",
  "module": "Aloollabs",
  "name": "Partner",

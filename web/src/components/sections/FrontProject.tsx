@@ -75,8 +75,8 @@ const FrontProject = () => {
                             <button
                                 key={index}
                                 onClick={() => handleSectorChange(sector)}
-                                className={`px-3 py-2 text-sm font-medium ${
-                                    activeSector === sector ? 'text-primary border-b-2 border-primary' : 'text-gray-500'
+                                className={`px-3 py-2 text-sm capitalize cursor-pointer font-medium ${
+                                    activeSector === sector ? 'text-primary  border-b-2 border-primary' : 'text-gray-500'
                                 }`}
                             >
                                 {sector}
@@ -106,7 +106,7 @@ const FrontProject = () => {
                                     <time className="block text-xs text-white/90">
                                         {new Date(project.start_date).toLocaleDateString()}
                                     </time>
-                                    <a href="#" onClick={() => navigate(`/web/projects/${project.name}`)}>
+                                    <a href="" onClick={() => navigate(`/web/programs/${project.name}`)}>
                                         <h3 className="mt-0.5 font-semibold text-lg text-white hover:text-primary">{project.title}</h3>
                                     </a>
                                     <p className="mt-2 line-clamp-3 text-sm/relaxed text-white/95">

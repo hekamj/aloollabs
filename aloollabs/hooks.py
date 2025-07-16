@@ -4,6 +4,7 @@ app_publisher = "Alool Technologies"
 app_description = "Web application by alool"
 app_email = "aloolsoft@gmail.com"
 app_license = "mit"
+app_logo_url = "/assets/aloollabs/web/favicon.svg"
 
 # Apps
 # ------------------
@@ -133,28 +134,28 @@ app_license = "mit"
 # Hook on document methods and events
 
 
-fixtures = [
-    "Custom Field",
+# fixtures = [
+#     "Custom Field",
     
-    {
-        "dt": "Site Block",
-        "filters": []
+#     {
+#         "dt": "Site Block",
+#         "filters": []
            
-    },
+#     },
   
-    {
-        "dt": "Site Page",
-        "filters": []
+#     {
+#         "dt": "Site Page",
+#         "filters": []
            
-    },
-    {
-        "dt": "Sector",
-        "filters": []
+#     },
+#     {
+#         "dt": "Sector",
+#         "filters": []
            
-    },
+#     },
 
   
-]
+# ]
 
 # doc_events = {
 # 	"*": {
