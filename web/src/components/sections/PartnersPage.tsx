@@ -1,7 +1,6 @@
 import { useFrappeGetDocList } from "frappe-react-sdk";
 import { Link } from "react-router-dom";
 import { Skeleton } from "@/components/ui/skeleton";
-import { Card, CardContent } from "@/components/ui/card";
 
 export default function PartnersPage() {
   const { data, isLoading, error } = useFrappeGetDocList("Partner", {
@@ -27,19 +26,25 @@ export default function PartnersPage() {
           </p>
         </div>
 
-        <div className="grid grid-cols-2 sm:grid-cols-6 md:grid-cols-6 lg:grid-cols-5 gap-6">
+        <div className="grid grid-cols-3 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-6">
           {isLoading
-            ? Array.from({ length: 10 }).map((_, i) => (
-                <Skeleton key={i} className="h-32 w-full rounded-xl" />
+            ? Array.from({ length: 12 }).map((_, i) => (
+                <Skeleton key={i} className="aspect-square w-full rounded-xl" />
               ))
             : data?.map((partner) => (
-                <Link to={`/web/partners/${partner.route}`} className="block">
-                <img
-                  src={partner.logo }
-                  alt={partner.title || `Logo `}
-                  className="h-18 max-w-[160px] object-contain mix-blend-darken hover:grayscale-0 transition duration-300"
-                />
-              </Link>
+                <Link
+                  to={`/web/partners/${partner.route}`}
+                  key={partner.name}
+                  className="group block bg-muted/30 hover:bg-muted rounded-xl p-4 transition"
+                >
+                  <div className="w-full h-24 flex items-center justify-center">
+                    <img
+                      src={partner.logo}
+                      alt={partner.title || "Partner Logo"}
+                      className="max-h-full max-w-full mix-blend-darken object-contain  group-hover:grayscale-0 transition duration-300"
+                    />
+                  </div>
+                </Link>
               ))}
         </div>
       </div>

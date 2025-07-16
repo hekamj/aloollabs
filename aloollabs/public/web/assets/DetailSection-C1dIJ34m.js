@@ -1,1 +1,0 @@
-import{j as e}from"./index-COPGoEDU.js";const r=({content:s})=>e.jsx("div",{className:" mx-auto ",children:e.jsx("div",{className:" mx-auto py-2  px-4 lg:px-8 max-w-screen-md",children:s&&e.jsx("div",{className:"prose lg:prose-lg mb-8 mx-auto dark:prose-invert",style:{fontFamily:""},dangerouslySetInnerHTML:{__html:s}})})});export{r as default};
