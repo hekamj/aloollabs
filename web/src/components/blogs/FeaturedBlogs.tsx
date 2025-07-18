@@ -1,10 +1,10 @@
 import React from "react";
 import { useFrappeGetDocList } from "frappe-react-sdk";
 import { format } from "date-fns";
-import { Link } from "react-router-dom";
 import BlogGridSkeleton from "./BlogGridSkeleton"; // Assuming the component is in the same directory
 import { Separator } from "../ui/separator";
 import { Button } from "../ui/button";
+import { Link } from "react-router-dom";
 
 interface BlogPost {
   name: string;

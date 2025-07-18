@@ -46,7 +46,7 @@ frappe.ui.form.on("Site Block", {
         __("Go To")
       );
   
-      // Button to generate the component
+     if( frm.doc.code){
       frm.add_custom_button(
         __("Generate Template"),
         function () {
@@ -86,7 +86,7 @@ frappe.ui.form.on("Site Block", {
         },
         __("Generate")
       );
-  
+    }
       // Button to generate template fields
       frm.add_custom_button(
         __("Generate Blank Fields"),
