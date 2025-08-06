@@ -83,7 +83,7 @@ export function Footer() {
   const { standalone, grouped } = groupFooterItems(data?.footer_items || []);
 
   return (
-    <footer className="bg-black">
+    <footer className="bg-primary">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="py-16">
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
@@ -96,7 +96,7 @@ export function Footer() {
                
               </div>
               {data?.footer_description && (
-                <p className="text-sm text-gray-400 leading-relaxed">
+                <p className="text-sm text-white leading-relaxed">
                   {data.footer_description}
                 </p>
               )}
@@ -113,7 +113,7 @@ export function Footer() {
                     <li key={item.label}>
                       <Link
                         to={item.url}
-                        className="text-sm text-gray-400 hover:text-primary transition-colors duration-200"
+                        className="text-sm text-white hover:text-black transition-colors duration-200"
                       >
                         {item.label}
                       </Link>
@@ -134,7 +134,7 @@ export function Footer() {
                     <li key={item.label}>
                       <Link
                         to={item.url}
-                        className="text-sm text-gray-400 hover:text-white transition-colors duration-200"
+                        className="text-sm text-white hover:text-black transition-colors duration-200"
                       >
                         {item.label}
                       </Link>
@@ -149,7 +149,7 @@ export function Footer() {
         {/* Bottom Section with Social Icons */}
         <div className="border-t border-white/10 py-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
-            <p className="text-sm text-gray-400">
+            <p className="text-sm text-gray-200">
              © {new Date().getFullYear()} {data?.app_name || ""}. All rights reserved.
             </p>
             
@@ -158,7 +158,7 @@ export function Footer() {
                 <a
                   key={social.label}
                   href={social.href}
-                  className="text-gray-400 hover:text-white transition-colors duration-200"
+                  className="text-gray-200 hover:text-white transition-colors duration-200"
                   aria-label={social.label}
                   target="_blank"
                   rel="noopener noreferrer"

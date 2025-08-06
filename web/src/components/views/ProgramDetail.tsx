@@ -55,13 +55,25 @@ export default function ProgramDetailPage() {
         <p className="text-lg text-muted-foreground">{program.description}</p>
       </div>
 
-      {/* About Section */}
       {program.about && (
         <div className="prose max-w-none prose-muted prose-headings:scroll-mt-20 dark:prose-invert">
           <h2>About the Program</h2>
-          <p className="whitespace-pre-line">{program.about}</p>
+          <div
+            dangerouslySetInnerHTML={{ __html: program.about }}
+          />
         </div>
       )}
+    {/* <div className="max-w-6xl p-3  mx-auto">
+      { program.about && (
+                           
+        <div
+        className="prose lg:prose-md mb-8 mx-auto dark:prose-invert"
+        
+        style={{ fontFamily: " " }}
+        dangerouslySetInnerHTML={{ __html: program.about }}
+    />
+        )}
+</div> */}
 
       {/* Partner Info */}
       {( program.logo) && (

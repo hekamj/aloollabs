@@ -65,7 +65,7 @@ const LogoGrid = ({
   return (
     <div
       className={cn(
-        "container mx-auto px-4 py-12 rounded-xl",
+        " mx-auto px-4 py-12 rounded-xl",
         showBackground &&
           "bg-gradient-to-r from-primary/5 to-secondary/5 shadow-sm border border-border/30"
       )}
