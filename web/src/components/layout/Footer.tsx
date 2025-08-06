@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom";
 import { useFrappeGetDoc } from "frappe-react-sdk";
-import { Facebook, Twitter, Instagram, Linkedin, Github } from "lucide-react";
+import DynamicIcon from "@/utils/DynamicIcon";
+import { FooterSkeleton } from "./FooterSkeleton";
 
 interface FooterItem {
   label: string;
@@ -15,42 +16,15 @@ interface GroupedFooterItems {
   };
 }
 
-interface SocialLink {
-  icon: React.ReactNode;
-  href: string;
-  label: string;
-}
 
-const socialLinks: SocialLink[] = [
-  {
-    icon: <Facebook className="h-5 w-5" />,
-    href: "https://www.facebook.com/aloolcreative",
-    label: "Facebook"
-  },
-  {
-    icon: <Twitter className="h-5 w-5" />,
-    href: "#",
-    label: "Twitter"
-  },
-  {
-    icon: <Instagram className="h-5 w-5" />,
-    href: "#",
-    label: "Instagram"
-  },
-  {
-    icon: <Linkedin className="h-5 w-5" />,
-    href: "#",
-    label: "LinkedIn"
-  },
-  {
-    icon: <Github className="h-5 w-5" />,
-    href: "#",
-    label: "GitHub"
-  }
-];
+
+
 
 export function Footer() {
-  const { data, error } = useFrappeGetDoc("Site Settings", "Site Settings");
+  const { data,isLoading } = useFrappeGetDoc("Site Settings", "Site Settings");
+  const socials = data?.socials || [];
+
+  if (isLoading || !data) return <FooterSkeleton />;
 
   // Group footer items
   const groupFooterItems = (items: FooterItem[] = []): { standalone: FooterItem[], grouped: GroupedFooterItems } => {
@@ -83,13 +57,13 @@ export function Footer() {
   const { standalone, grouped } = groupFooterItems(data?.footer_items || []);
 
   return (
-    <footer className="bg-primary">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="py-16">
-          <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+    <footer className={`bg-${data.footer_bg || "primary"}`}>
+      <div className="mx-auto max-w-7xl px-8 sm:px-6 lg:px-8">
+        <div className="py-12">
+          <div className=" grid grid-cols-1 md:grid-cols-[1fr_3fr] gap-3">
             {/* Company Info Section */}
-            <div className="space-y-8">
-              <div className="flex items-center">
+            <div className=" space-y-8 mb-6">
+              <div className=" flex items-center">
                 {data?.footer_logo && (
                   <img src={data.footer_logo} alt={data.app_name || ""} className="h-auto max-h-[110px] w-auto brightness-0 invert" />
                 )}
@@ -101,6 +75,8 @@ export function Footer() {
                 </p>
               )}
             </div>
+           
+            <div className="grid grid-cols-2  gap-3 sm:grid-cols-2  lg:grid-cols-4">
 
             {/* Grouped Sections */}
             {Object.entries(grouped).map(([sectionLabel, section]) => (
@@ -145,6 +121,7 @@ export function Footer() {
             )}
           </div>
         </div>
+        </div>
 
         {/* Bottom Section with Social Icons */}
         <div className="border-t border-white/10 py-8">
@@ -152,18 +129,18 @@ export function Footer() {
             <p className="text-sm text-gray-200">
              © {new Date().getFullYear()} {data?.app_name || ""}. All rights reserved.
             </p>
-            
+  
             <div className="flex space-x-6">
-              {socialLinks.map((social) => (
+              {socials.map((item: { url: string; platform: string; icon: string }, index: number) => (
                 <a
-                  key={social.label}
-                  href={social.href}
+                  key={index}
+                  href={item.url}
                   className="text-gray-200 hover:text-white transition-colors duration-200"
-                  aria-label={social.label}
+                  aria-label={item.platform}
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  {social.icon}
+                  <DynamicIcon name={item.icon} className="flex-shrink-0 w-6 h-6 text-white" />
                 </a>
               ))}
             </div>

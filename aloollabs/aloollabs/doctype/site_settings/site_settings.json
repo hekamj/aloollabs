@@ -49,10 +49,13 @@
   "footer_tab",
   "footer",
   "footer_items",
+  "social_links_section",
+  "socials",
   "footer_details_section",
   "copyright",
   "footer_logo",
   "hide_footer_signup",
+  "footer_bg",
   "column_break_37",
   "address",
   "footer_powered",
@@ -476,13 +479,29 @@
    "fieldtype": "Table",
    "label": "Route Redirects",
    "options": "Website Route Redirect"
+  },
+  {
+   "fieldname": "social_links_section",
+   "fieldtype": "Section Break",
+   "label": "Social Links"
+  },
+  {
+   "fieldname": "socials",
+   "fieldtype": "Table",
+   "label": "Socials",
+   "options": "Social Link"
+  },
+  {
+   "fieldname": "footer_bg",
+   "fieldtype": "Data",
+   "label": "Footer Background Color"
   }
  ],
  "icon": "fa fa-cog",
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2025-01-28 15:01:21.739661",
+ "modified": "2025-08-06 18:00:56.622073",
  "modified_by": "Administrator",
  "module": "Aloollabs",
  "name": "Site Settings",
@@ -510,6 +529,7 @@
    "share": 1
   }
  ],
+ "row_format": "Dynamic",
  "sort_field": "modified",
  "sort_order": "DESC",
  "states": [],
