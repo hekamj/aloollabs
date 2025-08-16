@@ -33,7 +33,7 @@ class Author(Document):
 	def on_update(self):
 		"if user is set, then update all older blogs"
 
-		from frappe.website.doctype.blog_post.blog_post import clear_blog_cache
+		from aloollabs.aloollabs.doctype.article.article import clear_blog_cache
 
 		clear_blog_cache()
 
