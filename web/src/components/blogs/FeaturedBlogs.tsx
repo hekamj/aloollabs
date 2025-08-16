@@ -19,7 +19,7 @@ interface BlogPost {
 }
 
 const FeaturedBlogs: React.FC = () => {
-  const { data: blogs, isLoading } = useFrappeGetDocList<BlogPost>("Blog Post", {
+  const { data: blogs, isLoading } = useFrappeGetDocList<BlogPost>("Article", {
     fields: [
       "name",
       "title",

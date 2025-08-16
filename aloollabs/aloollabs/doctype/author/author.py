@@ -1,0 +1,50 @@
+# Copyright (c) 2025, Alool Technologies and contributors
+# For license information, please see license.txt
+
+import frappe
+from frappe.model.document import Document
+
+
+class Author(Document):
+
+	# begin: auto-generated types
+	# This code is auto-generated. Do not modify anything in this block.
+
+	from typing import TYPE_CHECKING
+
+	if TYPE_CHECKING:
+		from frappe.types import DF
+
+		avatar: DF.AttachImage | None
+		bio: DF.SmallText | None
+		disabled: DF.Check
+		full_name: DF.Data
+		short_name: DF.Data
+		user: DF.Link | None
+
+	# end: auto-generated types
+	def validate(self):
+		if self.user and not frappe.db.exists("User", self.user):
+			# for data import
+			frappe.get_doc(
+				{"doctype": "User", "email": self.user, "first_name": self.user.split("@", 1)[0]}
+			).insert()
+
+	def on_update(self):
+		"if user is set, then update all older blogs"
+
+		from frappe.website.doctype.blog_post.blog_post import clear_blog_cache
+
+		clear_blog_cache()
+
+		if self.user:
+			for blog in frappe.db.sql_list(
+				"""select name from `tabArticle` where owner=%s
+				and ifnull(blogger,'')=''""",
+				self.user,
+			):
+				b = frappe.get_doc("Article", blog)
+				b.blogger = self.name
+				b.save()
+
+			frappe.permissions.add_user_permission("Blogger", self.name, self.user)

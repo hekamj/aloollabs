@@ -38,7 +38,7 @@ const BlogsByCategory: React.FC = () => {
     data: blogData,
     error,
     isLoading,
-  } = useFrappeGetDocList<BlogPost>("Blog Post", {
+  } = useFrappeGetDocList<BlogPost>("Article", {
     fields: [
       "name",
       "title",
