@@ -47,4 +47,4 @@ class Author(Document):
 				b.blogger = self.name
 				b.save()
 
-			frappe.permissions.add_user_permission("Blogger", self.name, self.user)
+			frappe.permissions.add_user_permission("Author", self.name, self.user)
