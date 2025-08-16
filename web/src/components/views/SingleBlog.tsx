@@ -45,7 +45,7 @@ const SingleBlog: React.FC = () => {
     data: blogData,
     error,
     isLoading,
-  } = useFrappeGetDoc<BlogPost>("Blog Post", name || "");
+  } = useFrappeGetDoc<BlogPost>("Article", name || "");
 
   useEffect(() => {
     if (blogData) {
@@ -55,7 +55,7 @@ const SingleBlog: React.FC = () => {
   }, [blogData]);
 
   // Fetch related blogs by the same category
-  const { data: relatedBlogData } = useFrappeGetDocList<BlogPost>("Blog Post", {
+  const { data: relatedBlogData } = useFrappeGetDocList<BlogPost>("Article", {
     fields: [
       "name",
       "title",
